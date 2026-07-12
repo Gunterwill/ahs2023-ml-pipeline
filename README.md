@@ -1,5 +1,4 @@
 # Predicting Household Income and Tenure from the American Housing Survey 2023
-**ML 7501 Applied Machine Learning**
 
 ## Project Overview
 
